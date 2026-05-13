@@ -1,0 +1,16 @@
+{
+  "name": "NemoClaw-live-enqueue-test-backend",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Backend services for Live Enqueue Test",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node runtime-server.mjs",
+    "test": "node --test",
+    "lint": "echo lint not configured"
+  },
+  "dependencies": {
+    "@robo-jedi-pl/agritwin-shared": "github:RoboJediPL/NemoClaw-live-enqueue-test-shared#main"
+  },
+  "devDependencies": {}
+}
